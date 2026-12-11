@@ -11,6 +11,7 @@ import { HospitalQualityInteractiveLegend } from './week-10/HospitalQualityInter
 import { HospitalQualityExplorerPolished } from './week-11/HospitalQualityExplorerPolished';
 import { HospitalProfileExplorer } from './week-12/HospitalProfileExplorer';
 import { HospitalQualityExplorerTabbed } from './week-13/HospitalQualityExplorerTabbed';
+import { HospitalQualityExplorerFinal } from './final/HospitalQualityExplorerFinal';
 
 export interface Assignment {
   id: string;
@@ -78,6 +79,11 @@ export const assignments: Assignment[] = [
     id: '13',
     name: 'Week 13',
     component: HospitalQualityExplorerTabbed,
+  },
+  {
+    id: 'final',
+    name: 'Final Project',
+    component: HospitalQualityExplorerFinal,
   },
 ];
 
